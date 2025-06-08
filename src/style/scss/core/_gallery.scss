@@ -1,0 +1,27 @@
+.gallery-section {
+  //   background-color: $color-sage;
+
+  .gallery-title {
+    font-size: 5rem;
+    font-weight: 700;
+    margin-right: 7rem;
+    margin-bottom: 1.5rem;
+    margin-top: 0;
+  }
+
+  .carousel {
+    border-radius: 20px;
+    content-visibility: auto;
+    background-color: $color-sage;
+    padding-block: 3rem;
+    @include lg {
+      padding-inline: 4rem;
+    }
+
+    img {
+      max-height: 600px;
+      aspect-ratio: 5 / 7;
+      object-fit: cover;
+    }
+  }
+}

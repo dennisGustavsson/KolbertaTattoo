@@ -1,0 +1,59 @@
+header {
+  background-color: $color-sage;
+  z-index: 3;
+  position: fixed;
+  width: 100%;
+
+  .navigationbar {
+    display: flex;
+    justify-content: flex-end;
+
+    @include md {
+      align-items: baseline;
+      justify-content: center;
+    }
+
+    a {
+      color: black;
+      font-weight: 600;
+      font-size: 1.5rem;
+
+      @include md {
+        font-size: 1.2rem;
+      }
+    }
+
+    .nav-links {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-in;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-inline: 20%;
+
+      &.show {
+        max-height: 800px;
+        flex-direction: column;
+      }
+      @include md {
+        max-height: none;
+        overflow: visible;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        margin-inline: 0;
+      }
+    }
+    .menu-toggle {
+      font-size: 2rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: block;
+      @include lg {
+        display: none;
+      }
+    }
+  }
+}

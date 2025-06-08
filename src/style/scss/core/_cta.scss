@@ -1,0 +1,60 @@
+.cta-section {
+  position: relative;
+  @include lg {
+    margin-bottom: -70px;
+    height: 800px;
+    width: 100%;
+  }
+  .image-box {
+    width: 50%;
+    img {
+      display: none;
+      height: 600px;
+      // transform: rotate(140deg);
+      position: absolute;
+      top: 0;
+      z-index: -1;
+      opacity: 0.1;
+      overflow: hidden;
+
+      @include lg {
+        display: block;
+        position: absolute;
+        // top: -200px;
+        z-index: -1;
+        margin-right: 2rem;
+        opacity: 1;
+        height: 1000px;
+      }
+    }
+  }
+  .cta-box {
+    padding-inline: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 2rem;
+
+    @include lg {
+      padding-top: 7rem;
+      height: 800px;
+      // width: 600px;
+      width: 50%;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      @include lg {
+        font-size: 3rem;
+        font-weight: 700;
+        line-height: 1.5;
+      }
+      // margin-bottom: 2rem;
+    }
+  }
+}

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kolberta Tattoo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+      crossorigin="anonymous"
+    ></script>
+    <link href="./style/style.min.css" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body class="text-dark">
+    <!-- Header -->
+    <header>
+      <div class="container py-3 navigationbar">
+        <nav id="nav-menu" class="nav-links">
+          <a href="#about" class="text-decoration-none m-2">Om mig</a>
+          <a href="#gallery" class="text-decoration-none m-2">Galleri</a>
+          <a href="#care" class="text-decoration-none m-2">Skötselråd</a>
+          <a href="#contact" class="text-decoration-none m-2">Kontakt</a>
+        </nav>
+        <button
+          id="menu-toggle"
+          class="menu-toggle d-md-none"
+          aria-label="Meny"
+        >
+          &#9776;
+          <!-- Unicode för hamburgermenyn -->
+        </button>
+      </div>
+    </header>
+
+    <section id="hero" class="hero-section container">
+      <div class="container d-flex justify-content-center">
+        <div
+          data-aos="fade"
+          data-aos-delay="300"
+          data-aos-duration="1000"
+          data-aos-easing="ease-in-out"
+          class="mb-3"
+        >
+          <h1 id="headtitleid" class="headtitle row">Kolberta Tattoo</h1>
+          <h2 class="row m-0 headtitle-sub">Örebro</h2>
+        </div>
+      </div>
+
+      <div
+        data-aos="fade-down"
+        data-aos-delay="400"
+        data-aos-duration="1000"
+        data-aos-once="false"
+        data-aos-easing="ease-in-out"
+        id="about"
+        class="about-section container d-flex justify-content-center m-0"
+      >
+        <!-- Om Tatueraren -->
+
+        <div class="green-box">
+          <p class="m-lg-4">
+            Caroline är specialiserad på neo-traditionella motiv med tydliga
+            linjer, djupa färger och en konstnärlig känsla för det unika.
+          </p>
+        </div>
+
+        <div class="img-bg">
+          <img
+            src="../public/images/hero-portrait.jpg"
+            alt="Tatueringsarbete av Caroline"
+            class="portrait-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Boknings cta-->
+
+    <section
+      id="booking-cta"
+      class="cta-section"
+      data-aos="fade-up"
+      data-aos-delay="700"
+      data-aos-duration="1000"
+      data-aos-once="false"
+      data-aos-easing="ease-in-out"
+    >
+      <div class="container pb-2">
+        <div class="row">
+          <div class="col-lg-6 image-box">
+            <img src="/public/images/Untitled_Artwork-1.png" alt="flower" />
+          </div>
+          <div class="col-lg-6 cta-box">
+            <h2>
+              Boka din tid hos Caroline. Konstnärlig precision och unika motiv i
+              varje tatuering.
+            </h2>
+            <a class="btn-theme mt-3 mb-4" href="#contact">Kontakta Caroline</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galleri -->
+    <section id="gallery">
+      <div
+        data-aos="fade-up"
+        data-aos-delay="100"
+        data-aos-once="false"
+        data-aos-easing="ease-in-out"
+        class="gallery-section container pt-2"
+      >
+        <h2 class="gallery-title text-end">Galleri</h2>
+
+        <div class="carousel row g-3">
+          <div class="col-sm-6 col-md-4">
+            <img
+              src="/public/images/gallery-1.jpeg"
+              alt="Tatuering 1"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4">
+            <img
+              src="/public/images/gallery-2.jpg"
+              alt="Tatuering 2"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4">
+            <img
+              src="/public/images/gallery-3.jpg"
+              alt="Tatuering 3"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4 d-none">
+            <img
+              src="/public/images/gallery-4.jpg"
+              alt="Tatuering 3"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4 d-none">
+            <img
+              src="/public/images/gallery-5.jpg"
+              alt="Tatuering 2"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4 d-none">
+            <img
+              src="/public/images/gallery-6.jpg"
+              alt="Tatuering 2"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4 d-none">
+            <img
+              src="/public/images/gallery-7.jpg"
+              alt="Tatuering 2"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4 d-none">
+            <img
+              src="/public/images/gallery-8.jpg"
+              alt="Tatuering 2"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4 d-none">
+            <img
+              src="/public/images/gallery-9.jpg"
+              alt="Tatuering 2"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4 d-none">
+            <img
+              src="/public/images/gallery-10.jpg"
+              alt="Tatuering 2"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4 d-none">
+            <img
+              src="/public/images/gallery-11.png"
+              alt="Tatuering 2"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4 d-none">
+            <img
+              src="/public/images/gallery-12.jpg"
+              alt="Tatuering 2"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+          <div class="col-sm-6 col-md-4 d-none">
+            <img
+              src="/public/images/gallery-13.png"
+              alt="Tatuering 2"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <button id="loadMoreBtn" class="btn-theme">Visa fler bilder</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="contact" class="contact-section py-lg-5 px-lg-3">
+      <div
+        data-aos="fade-up-right"
+        data-aos-delay="200"
+        data-aos-once="false"
+        data-aos-easing="ease-in-out"
+        class="container text-center"
+      >
+        <h2 class="mb-3 contact-title">Kontakt</h2>
+        <div class="contact-box border-rad-theme-2">
+          <p class="mb-3 mt-3">
+            Vill du boka en tid eller har frågor? Skicka ett mejl till mig:
+          </p>
+          <button id="openContactModal" class="email-link btn-theme">
+            Mejla mig
+          </button>
+          <iframe
+            id="googlemaps"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2038.2015495150858!2d15.223024200000001!3d59.279487800000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e379595af47c4cf%3A0xa9dfd9688d47fec5!2sKolberta%20tattoo!5e0!3m2!1ssv!2sse!4v1748271056254!5m2!1ssv!2sse"
+            width="100%"
+            height="400"
+            style="border-radius: 25px"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skötselråd -->
+    <section id="care" class="py-lg-5 px-lg-3 care">
+      <div
+        data-aos="fade-up-left"
+        data-aos-delay="200"
+        data-aos-once="false"
+        data-aos-easing="ease-in-out"
+        class="container"
+      >
+        <h2 class="mb-3 care-title">Skötselråd</h2>
+        <div class="care-box border-rad-theme-1">
+          <p>Tvätta tatueringen försiktigt med ljummet vatten och mild tvål.</p>
+          <p>Använd en oparfymerad fuktkräm rekommenderad av din tatuerare.</p>
+          <p>Undvik direkt solljus och bad under läkningsperioden.</p>
+          <p>Klappa torrt med en ren handduk – gnugga inte.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top mt-5">
+      <div class="container py-3 text-center text-muted">
+        ©
+        <script>
+          document.write(/\d{4}/.exec(Date())[0]);
+        </script>
+        Kolberta Tattoo. Alla rättigheter förbehållna.
+      </div>
+    </footer>
+    <div class="footer-image container-fluid">
+      <img src="/public/images/bottom-image.png" alt="big flower" />
+    </div>
+
+    <div
+      id="contactModal"
+      class="modal-overlay d-none"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="contactModalTitle"
+    >
+      <div
+        class="modal-content p-4 bg-white rounded shadow-lg position-relative text-start"
+      >
+        <h2 id="contactModalTitle" class="mb-3">Innan du kontaktar mig</h2>
+
+        <p class="mb-2">
+          Läs detta innan du mejlar – det hjälper dig få snabbare svar:
+        </p>
+
+        <h5 class="mt-3">📧 Hur du kontaktar mig:</h5>
+        <ul class="small mb-3">
+          <li>
+            Jag svarar normalt inom 1–7 dagar – skicka igen efter 10 dagar om du
+            inte fått svar.
+          </li>
+          <li>Du når mig via e-post.</li>
+          <li>
+            Vill du prata i person? Skicka ett meddelande så får du veta när jag
+            är i studion.
+          </li>
+        </ul>
+
+        <h5 class="mt-3">📌 Vad du ska skicka med i ditt meddelande:</h5>
+        <ul class="small mb-3">
+          <li>Motiv</li>
+          <li>Placering</li>
+          <li>Färg eller gråskala</li>
+          <li>Referensbilder</li>
+          <li>Om du vill tatuera dig i Örebro eller i aktuell gäststudio</li>
+          <li>Vilka dagar som passar dig</li>
+          <li>Eventuella frågor</li>
+        </ul>
+
+        <h5 class="mt-3">⏳ Väntetid:</h5>
+        <ul class="small mb-3">
+          <li>Oftast finns tid inom några veckor.</li>
+        </ul>
+
+        <h5 class="mt-3">💰 Priser (cirka):</h5>
+        <ul class="small mb-3">
+          <li>Minimum: 1500 kr</li>
+          <li>3 timmar: 3000 kr</li>
+          <li>Heldag: 6000 kr</li>
+          <li>Exakt pris ges efter tatueringen är klar.</li>
+          <li>Betalning med kontanter, swish eller kort.</li>
+        </ul>
+
+        <h5 class="mt-3">📅 Bokning & avbokning:</h5>
+        <ul class="small mb-3">
+          <li>Boka via mail eller direkt i studion.</li>
+          <li>Avboka i god tid. Uteblivna tider debiteras.</li>
+          <li>
+            Se till att du kan vara ledig och har ekonomi för din tid innan du
+            bokar.
+          </li>
+        </ul>
+
+        <h5 class="mt-3">🎨 Design:</h5>
+        <ul class="small mb-4">
+          <li>
+            Fundera noga – tatueringar är permanenta, trender är inte det.
+          </li>
+          <li>Skicka gärna flera referensbilder.</li>
+          <li>Kolla min stil på Instagram/Facebook innan du bokar.</li>
+          <li>Design sker först efter att du har bokat.</li>
+        </ul>
+
+        <a href="mailto:kolbertatattoo@gmail.com" class="btn btn-theme">
+          Jag förstår – Mejla nu
+        </a>
+        <button
+          id="closeContactModal"
+          class="btn btn-outline-dark rounded-pill position-absolute top-0 end-0 m-3"
+        >
+          ✖
+        </button>
+      </div>
+    </div>
+    <!-- JavaScript -->
+    <script type="module" src="./script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        // Disable AOS on screens smaller than 992px (Bootstrap's lg breakpoint)
+        disable: function () {
+          return window.innerWidth < 992;
+        },
+      });
+    </script>
+  </body>
+</html>

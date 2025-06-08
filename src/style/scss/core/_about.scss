@@ -1,0 +1,133 @@
+.hero-section {
+  // display: grid;
+  // justify-items: center;
+
+  .headtitle {
+    font-size: 3rem;
+    position: fixed;
+    top: 10px;
+    left: 15px;
+    color: white;
+    z-index: 5;
+    @include lg {
+      color: $color-eerie-black;
+      padding: 4rem 1rem;
+      text-align: center;
+      position: relative;
+      font-size: 10rem;
+      font-weight: 700;
+      margin: 0;
+    }
+  }
+  .hideTitle {
+    opacity: 0;
+    z-index: -1;
+  }
+  .headtitle-sub {
+    display: none;
+
+    @include lg {
+      display: block;
+    }
+  }
+
+  //grid section
+  .about-section {
+    display: grid;
+    justify-items: center;
+    grid-template-columns: 1fr;
+    // width: 100%;
+    min-height: 700px;
+    // height: 800px;
+    position: relative;
+    margin: 0;
+
+    @include lg {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    z-index: 1;
+    .green-box {
+      max-width: 700px;
+      height: 600px; // mobile
+      display: flex;
+      flex-direction: column; // mobile
+      justify-content: end;
+      align-items: end;
+      z-index: 2;
+
+      @include lg {
+        justify-content: center;
+        align-items: center;
+        width: 70%;
+        background-color: $color-sage;
+        border-top-left-radius: 100px;
+        border-bottom-left-radius: 20px;
+        height: 700px;
+        min-width: 700px;
+        padding: 1rem;
+        // margin: auto;
+      }
+      p {
+        margin-inline: 1rem; // mobile
+        font-size: 1.4rem; // mobile
+        text-shadow: 0 0 5px black;
+        color: white;
+        // max-width: 600px;
+        font-weight: 600;
+        @include md {
+          text-shadow: none;
+        }
+        @include xl {
+          // padding: 2rem;
+          font-size: 2.5rem;
+          line-height: 1.7;
+        }
+      }
+    }
+    .img-bg {
+      position: absolute;
+      height: 600px;
+      // margin-bottom: 600px;
+      top: -100px;
+      z-index: 0;
+      left: 0;
+      max-height: 600px;
+
+      @include md {
+        top: 0;
+      }
+      @include lg {
+        position: static;
+
+        background-color: $color-sage;
+        border-bottom-right-radius: 100px;
+        border-top-right-radius: 20px;
+      }
+      .portrait-img {
+        filter: grayscale(100);
+
+        object-fit: cover;
+        width: 100%;
+        @include md {
+          height: 600px;
+          width: 900px;
+        }
+
+        @include lg {
+          // position: static;
+          // width: 50%;
+          height: 700px;
+          aspect-ratio: 5 / 7;
+          object-fit: cover;
+          z-index: 2;
+          // top: auto;
+          // left: auto;
+          border-top-left-radius: 100px;
+          border-bottom-right-radius: 100px;
+          border-top-right-radius: 20px;
+          border-bottom-left-radius: 20px;
+        }
+      }
+    }
+  }
+}
