@@ -27,21 +27,21 @@ export const setupLightbox = () => {
   const leftButton = document.createElement("button");
   leftButton.innerHTML = "&#11244;";
   leftButton.className = `
-    position-absolute start-0 ms-3 btn px-4 btn-shadow fs-3 fw-bold 
+    position-absolute start-0 ms-3 btn px-lg-4 btn-shadow fs-3 fw-bold 
     rounded-pill bg-white
   `;
 
   const rightButton = document.createElement("button");
   rightButton.innerHTML = "&#11246;";
   rightButton.className = `
-    position-absolute end-0 me-3 px-4 btn btn-shadow fs-3 fw-bold 
+    position-absolute end-0 me-3 px-lg-4 btn btn-shadow fs-3 fw-bold 
     rounded-pill bg-white
   `;
 
   const closeButton = document.createElement("button");
   closeButton.innerHTML = "✖";
   closeButton.className = `
-    position-absolute top-0 end-0 mt-3 me-3 btn fs-4 px-3 py-2 
+    position-absolute top-0 end-0 mt-5 me-3 btn fs-4 px-3 py-2 
     fw-bold btn-shadow rounded-pill bg-white z-50
   `;
 

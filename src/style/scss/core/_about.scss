@@ -3,20 +3,27 @@
   // justify-items: center;
 
   .headtitle {
-    font-size: 3rem;
+    font-size: 1.5rem;
     position: fixed;
-    top: 10px;
-    left: 15px;
+    top: 15px;
+    left: 20px;
     color: white;
-    z-index: 5;
+    z-index: 4;
+    display: none; // TESTING TESTING
+    @include md {
+      display: none;
+    }
     @include lg {
+      display: block;
       color: $color-eerie-black;
-      padding: 4rem 1rem;
+      padding-top: 4rem;
+      padding-bottom: 1.6rem;
       text-align: center;
       position: relative;
       font-size: 10rem;
       font-weight: 700;
       margin: 0;
+      width: 100%;
     }
   }
   .hideTitle {
@@ -34,94 +41,148 @@
   //grid section
   .about-section {
     display: grid;
-    justify-items: center;
+    justify-content: center;
     grid-template-columns: 1fr;
-    // width: 100%;
-    min-height: 700px;
-    // height: 800px;
-    position: relative;
+    margin-inline: 2rem;
+    height: 100vh;
     margin: 0;
 
-    @include lg {
+    @include md {
       grid-template-columns: repeat(2, 1fr);
+      justify-content: start;
+      height: 90vh;
+    }
+
+    @include lg {
+      height: auto;
     }
     z-index: 1;
     .green-box {
       max-width: 700px;
-      height: 600px; // mobile
+      // height: 600px; // mobile
       display: flex;
       flex-direction: column; // mobile
-      justify-content: end;
-      align-items: end;
+      justify-content: start;
+      padding-top: 5rem;
+      // align-items: end;
       z-index: 2;
 
       @include lg {
+        justify-content: end;
+        align-items: end;
         justify-content: center;
         align-items: center;
-        width: 70%;
+        width: 100%;
         background-color: $color-sage;
         border-top-left-radius: 100px;
         border-bottom-left-radius: 20px;
         height: 700px;
-        min-width: 700px;
+        // min-width: 700px;
         padding: 1rem;
-        // margin: auto;
       }
-      p {
-        margin-inline: 1rem; // mobile
+      h1 {
+        // backdrop-filter: blur(5px);
+        border-radius: 20px;
         font-size: 1.4rem; // mobile
         text-shadow: 0 0 5px black;
+        // background-color: $color-sage;
         color: white;
-        // max-width: 600px;
         font-weight: 600;
         @include md {
+          padding: 1rem;
+          font-size: 2rem;
+          width: 100%;
+        }
+        @include lg {
+          padding: 1rem 2rem;
           text-shadow: none;
         }
         @include xl {
-          // padding: 2rem;
           font-size: 2.5rem;
           line-height: 1.7;
         }
+
+        .line1 {
+          font-size: 3rem;
+          font-display: block;
+          font-weight: 700;
+          text-align: right;
+
+          @include md {
+            font-size: 2.4rem;
+          }
+          @include lg {
+            display: none;
+          }
+        }
+        .line2 {
+          font-size: 2.5rem;
+          line-height: 1;
+          font-style: italic;
+          @include lg {
+            font-size: 5rem;
+          }
+        }
+        .line3 {
+          @include lg {
+            font-size: 3rem;
+          }
+        }
+        .line4 {
+          text-align: end;
+          font-size: 1.5em;
+          font-style: italic;
+        }
+        // .highlight {
+        //   // color: $color-sage;
+        // }
       }
     }
     .img-bg {
       position: absolute;
-      height: 600px;
-      // margin-bottom: 600px;
-      top: -100px;
+      height: 100vh;
+      top: -2rem;
       z-index: 0;
       left: 0;
-      max-height: 600px;
+      width: 100%;
+      display: grid;
+      justify-items: center;
 
       @include md {
+        position: absolute;
+
         top: 0;
       }
       @include lg {
         position: static;
-
+        height: auto;
+        width: 100%;
         background-color: $color-sage;
         border-bottom-right-radius: 100px;
         border-top-right-radius: 20px;
+        border-bottom-left-radius: 0px;
       }
       .portrait-img {
+        // margin-top: 5rem;
         filter: grayscale(100);
-
-        object-fit: cover;
+        height: 100%;
         width: 100%;
+        // width: 70%;
+        // margin-bottom: 2rem;
+        // height: 70%;
+        object-fit: cover;
         @include md {
-          height: 600px;
-          width: 900px;
+          width: 100%;
+          margin-inline: auto;
+          aspect-ratio: 6 / 7;
         }
 
         @include lg {
-          // position: static;
-          // width: 50%;
           height: 700px;
-          aspect-ratio: 5 / 7;
+          width: 100%;
+          aspect-ratio: 6 / 7;
           object-fit: cover;
           z-index: 2;
-          // top: auto;
-          // left: auto;
           border-top-left-radius: 100px;
           border-bottom-right-radius: 100px;
           border-top-right-radius: 20px;
