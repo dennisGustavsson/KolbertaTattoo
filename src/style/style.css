@@ -190,6 +190,11 @@ header .navigationbar .menu-toggle {
   padding-top: 5rem;
   z-index: 2;
 }
+@media (min-width: 768px) {
+  .hero-section .about-section .green-box {
+    width: 900px;
+  }
+}
 @media (min-width: 992px) {
   .hero-section .about-section .green-box {
     justify-content: end;
@@ -220,7 +225,7 @@ header .navigationbar .menu-toggle {
 }
 @media (min-width: 992px) {
   .hero-section .about-section .green-box h1 {
-    padding: 1rem 2rem;
+    padding: 0.2rem 2rem;
     text-shadow: none;
   }
 }
@@ -231,14 +236,15 @@ header .navigationbar .menu-toggle {
   }
 }
 .hero-section .about-section .green-box h1 .line1 {
+  display: block;
   font-size: 3rem;
   font-display: block;
   font-weight: 700;
-  text-align: right;
+  text-align: center;
 }
 @media (min-width: 768px) {
   .hero-section .about-section .green-box h1 .line1 {
-    font-size: 2.4rem;
+    font-size: 5rem;
   }
 }
 @media (min-width: 992px) {
@@ -247,14 +253,24 @@ header .navigationbar .menu-toggle {
   }
 }
 .hero-section .about-section .green-box h1 .line2 {
+  display: inline-block;
   font-size: 2.5rem;
   line-height: 1;
   font-style: italic;
+}
+@media (min-width: 768px) {
+  .hero-section .about-section .green-box h1 .line2 {
+    font-size: 3.4rem;
+    margin-bottom: 0.6rem;
+  }
 }
 @media (min-width: 992px) {
   .hero-section .about-section .green-box h1 .line2 {
     font-size: 5rem;
   }
+}
+.hero-section .about-section .green-box h1 .line3 {
+  display: inline-block;
 }
 @media (min-width: 992px) {
   .hero-section .about-section .green-box h1 .line3 {
@@ -265,6 +281,7 @@ header .navigationbar .menu-toggle {
   text-align: end;
   font-size: 1.5em;
   font-style: italic;
+  display: block;
 }
 .hero-section .about-section .img-bg {
   position: absolute;

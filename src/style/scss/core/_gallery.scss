@@ -13,7 +13,8 @@
     border-radius: 20px;
     content-visibility: auto;
     background-color: $color-sage;
-    padding-block: 3rem;
+    padding-top: 3rem;
+    padding-bottom: 4.2rem;
     @include lg {
       padding-inline: 4rem;
     }

@@ -15,35 +15,23 @@ export const setupLightbox = () => {
   // Lightbox-overlay
   const lightbox = document.createElement("div");
   lightbox.id = "lightbox";
-  lightbox.className = `
-    position-fixed top-0 start-0 w-100 h-100 bg-white bg-opacity-75 
-    d-flex align-items-center justify-content-center z-50 d-none mt-5
-  `;
+  lightbox.className = "lightbox-overlay d-none";
 
   const lightboxImage = document.createElement("img");
-  lightboxImage.className = "mw-100 mh-100 rounded shadow-lg";
+  lightboxImage.className = "lightbox-image";
   lightboxImage.setAttribute("tabindex", "0");
 
   const leftButton = document.createElement("button");
   leftButton.innerHTML = "&#11244;";
-  leftButton.className = `
-    position-absolute start-0 ms-3 btn px-lg-4 btn-shadow fs-3 fw-bold 
-    rounded-pill bg-white
-  `;
+  leftButton.className = "lightbox-btn lightbox-btn-left";
 
   const rightButton = document.createElement("button");
   rightButton.innerHTML = "&#11246;";
-  rightButton.className = `
-    position-absolute end-0 me-3 px-lg-4 btn btn-shadow fs-3 fw-bold 
-    rounded-pill bg-white
-  `;
+  rightButton.className = "lightbox-btn lightbox-btn-right";
 
   const closeButton = document.createElement("button");
   closeButton.innerHTML = "✖";
-  closeButton.className = `
-    position-absolute top-0 end-0 mt-5 me-3 btn fs-4 px-3 py-2 
-    fw-bold btn-shadow rounded-pill bg-white z-50
-  `;
+  closeButton.className = "lightbox-btn lightbox-btn-close";
 
   lightbox.appendChild(lightboxImage);
   lightbox.appendChild(leftButton);
@@ -120,5 +108,12 @@ export const setupLightbox = () => {
     toggleButton.textContent = expanded
       ? "Visa färre bilder"
       : "Visa fler bilder";
+  });
+
+  // Close lightbox when clicking outside the image
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) {
+      closeLightbox();
+    }
   });
 };

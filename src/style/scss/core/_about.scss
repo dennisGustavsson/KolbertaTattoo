@@ -66,6 +66,9 @@
       padding-top: 5rem;
       // align-items: end;
       z-index: 2;
+      @include md {
+        width: 900px;
+      }
 
       @include lg {
         justify-content: end;
@@ -94,7 +97,7 @@
           width: 100%;
         }
         @include lg {
-          padding: 1rem 2rem;
+          padding: 0 2rem;
           text-shadow: none;
         }
         @include xl {
@@ -103,27 +106,35 @@
         }
 
         .line1 {
+          display: block;
           font-size: 3rem;
           font-display: block;
           font-weight: 700;
-          text-align: right;
+          text-align: center;
 
           @include md {
-            font-size: 2.4rem;
+            font-size: 5rem;
           }
           @include lg {
             display: none;
           }
         }
         .line2 {
+          display: inline-block;
           font-size: 2.5rem;
           line-height: 1;
           font-style: italic;
+          @include md {
+            font-size: 3.4rem;
+            margin-bottom: 0.6rem;
+          }
           @include lg {
             font-size: 5rem;
           }
         }
         .line3 {
+          display: inline-block;
+          line-height: 1.2;
           @include lg {
             font-size: 3rem;
           }
@@ -132,6 +143,7 @@
           text-align: end;
           font-size: 1.5em;
           font-style: italic;
+          display: block;
         }
         // .highlight {
         //   // color: $color-sage;
