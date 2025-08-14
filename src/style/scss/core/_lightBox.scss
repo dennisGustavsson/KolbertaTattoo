@@ -1,3 +1,5 @@
+@use "./breakpoints";
+
 .lightbox-overlay {
   position: fixed;
   top: 0;
@@ -24,7 +26,8 @@
   height: auto;
 }
 
-@media (min-width: 768px) {
+// Replace @media with breakpoint mixin
+@include breakpoints.md {
   .lightbox-image {
     max-width: 60vw;
     max-height: 70vh;
@@ -55,7 +58,7 @@
   top: auto;
   transform: none;
 
-  @include md {
+  @include breakpoints.md {
     left: 20rem;
   }
 }
@@ -65,7 +68,7 @@
   bottom: 2rem;
   top: auto;
   transform: none;
-  @include md {
+  @include breakpoints.md {
     right: 20rem;
   }
 }

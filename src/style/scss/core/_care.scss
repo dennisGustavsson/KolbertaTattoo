@@ -1,3 +1,6 @@
+@use "./breakpoints";
+@use "./variables";
+
 .care {
   width: 100%;
   .care-title {
@@ -6,7 +9,7 @@
     text-align: start;
   }
   .care-box {
-    background-color: $color-sage;
+    background-color: variables.$color-sage;
 
     font-size: 1.2rem;
     font-weight: 600;
@@ -14,7 +17,7 @@
     padding-block: 1.5rem;
     padding-inline: 1.5rem;
 
-    @include lg {
+    @include breakpoints.lg {
       font-size: 2rem;
       font-weight: 600;
       padding-block: 4rem;

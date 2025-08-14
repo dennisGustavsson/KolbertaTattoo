@@ -1,8 +1,5 @@
-$color-eerie-black: #1d1e18;
-$color-mossgreen: #69671f;
-$color-dark-goldenrod: #c1923d;
-$color-sage: #bcc69a;
-$color-black-bean: #4f1507;
+@use "./breakpoints";
+@use "./variables";
 
 * {
   font-family: "Manrope", sans-serif;
@@ -10,7 +7,7 @@ $color-black-bean: #4f1507;
 }
 
 .btn-theme {
-  background-color: #c1923d;
+  background-color: variables.$color-dark-goldenrod;
   padding-block: 1.3rem;
   padding-inline: 3.5rem;
   border-radius: 40px;
@@ -21,7 +18,7 @@ $color-black-bean: #4f1507;
   transition: background-color 0.3s;
 
   &:hover {
-    background-color: $color-mossgreen;
+    background-color: variables.$color-mossgreen;
     color: white;
   }
 }
@@ -35,7 +32,7 @@ $color-black-bean: #4f1507;
   border-bottom-left-radius: 20px;
   border-top-right-radius: 20px;
 
-  @include lg {
+  @include breakpoints.lg {
     border-top-left-radius: 80px;
     border-bottom-right-radius: 80px;
     border-bottom-left-radius: 20px;
@@ -48,7 +45,7 @@ $color-black-bean: #4f1507;
   border-bottom-left-radius: 40px;
   border-top-right-radius: 40px;
 
-  @include lg {
+  @include breakpoints.lg {
     border-top-left-radius: 20px;
     border-bottom-right-radius: 20px;
     border-bottom-left-radius: 80px;
