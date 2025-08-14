@@ -1,5 +1,8 @@
+@use "./breakpoints";
+@use "./variables";
+
 .gallery-section {
-  //   background-color: $color-sage;
+  //   background-color: variables.$color-sage;
 
   .gallery-title {
     font-size: 5rem;
@@ -12,10 +15,10 @@
   .carousel {
     border-radius: 20px;
     content-visibility: auto;
-    background-color: $color-sage;
+    background-color: variables.$color-sage;
     padding-top: 3rem;
     padding-bottom: 4.2rem;
-    @include lg {
+    @include breakpoints.lg {
       padding-inline: 4rem;
     }
 

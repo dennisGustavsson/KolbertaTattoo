@@ -1,3 +1,6 @@
+@use "./breakpoints";
+@use "./variables";
+
 .contact-section {
   margin-top: 4rem;
   .contact-title {
@@ -10,33 +13,33 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    background-color: $color-mossgreen;
+    background-color: variables.$color-mossgreen;
     color: white;
     padding-top: 2rem;
     padding-inline: 1rem;
     font-size: 1.4rem;
 
-    @include lg {
+    @include breakpoints.lg {
       padding: 3rem;
       font-size: 2rem;
       font-weight: 600;
     }
 
     .email-link {
-      background-color: $color-dark-goldenrod;
+      background-color: variables.$color-dark-goldenrod;
       color: white;
       text-decoration: none;
       font-size: 1.7rem;
       padding: 1rem 2.6rem;
-      @include lg {
+      transition: background-color 0.5s ease-in-out;
+      margin-bottom: 4rem;
+      border-radius: 45px;
+      @include breakpoints.lg {
         font-size: 2rem;
         padding-inline: 3rem;
         padding-block: 1.3rem;
         margin-top: 3rem;
       }
-      margin-bottom: 4rem;
-      border-radius: 45px;
-      transition: background-color 0.5s ease-in-out;
 
       &:hover {
         background-color: rgba(120, 32, 101, 0.77);
@@ -57,14 +60,14 @@
     height: 400px;
     // width: 700px;
     // max-width: 700px;
-    background-color: $color-sage;
+    background-color: variables.$color-sage;
     padding: 0.4rem;
     margin-bottom: 1rem;
     box-shadow: 1px 6px 80px -17px rgba(255, 255, 255, 0.4);
     -webkit-box-shadow: 1px 6px 80px -17px rgba(255, 255, 255, 0.4);
     -moz-box-shadow: 1px 6px 80px -17px rgba(255, 255, 255, 0.4);
 
-    @include lg {
+    @include breakpoints.lg {
       margin-bottom: 0;
     }
   }

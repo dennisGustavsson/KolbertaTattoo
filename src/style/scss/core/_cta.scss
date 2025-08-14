@@ -1,6 +1,8 @@
+@use "./breakpoints";
+
 .cta-section {
   position: relative;
-  @include lg {
+  @include breakpoints.lg {
     margin-bottom: -70px;
     height: 800px;
     width: 100%;
@@ -17,7 +19,7 @@
       opacity: 0.1;
       overflow: hidden;
 
-      @include lg {
+      @include breakpoints.lg {
         display: block;
         position: absolute;
         // top: -200px;
@@ -37,11 +39,11 @@
     // padding-top: 2rem;
     margin-top: 4rem;
 
-    @include md {
+    @include breakpoints.md {
       padding-top: 3rem;
     }
 
-    @include lg {
+    @include breakpoints.lg {
       padding-top: 7rem;
       height: 800px;
       // width: 600px;
@@ -55,7 +57,7 @@
     h2 {
       font-size: 2rem;
       font-weight: 700;
-      @include lg {
+      @include breakpoints.lg {
         font-size: 3rem;
         font-weight: 700;
         line-height: 1.5;

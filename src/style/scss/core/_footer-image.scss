@@ -1,7 +1,9 @@
+@use "./breakpoints";
+
 .footer-image {
   display: none;
 
-  @include lg {
+  @include breakpoints.lg {
     display: flex;
     justify-content: center;
     position: fixed;

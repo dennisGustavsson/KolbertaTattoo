@@ -1,14 +1,15 @@
+@use "./core/breakpoints";
+@use "./core/base";
+@use "./core/variables";
+
+@use "./core/header";
+@use "./core/about";
+@use "./core/cta";
+@use "./core/gallery";
+@use "./core/lightBox";
+@use "./core/contact";
+@use "./core/care";
+@use "./core/footer-image";
+@use "./core/footer";
+
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap");
-
-@import "./core/breakpoints";
-@import "./core/base";
-
-@import "./core/header";
-@import "./core/about";
-@import "./core/cta";
-@import "./core/gallery";
-@import "./core/lightBox";
-@import "./core/contact";
-@import "./core/care";
-@import "./core/footer-image";
-@import "./core/footer";
