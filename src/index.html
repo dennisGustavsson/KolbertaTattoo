@@ -39,45 +39,40 @@
       </div>
     </header>
 
+    <!--TODO FIX HERO SECTION  -->
+
     <section id="hero" class="hero-section">
-      <div class="d-flex justify-content-center">
-        <div
-          data-aos="fade"
-          data-aos-delay="300"
-          data-aos-duration="1000"
-          data-aos-easing="ease-in-out"
-          class="mb-3"
-        >
-          <h1 id="headtitleid" class="headtitle row">Kolberta Tattoo</h1>
-          <!-- <h2 class="row m-0 headtitle-sub">Örebro</h2> -->
-        </div>
-      </div>
+      <!-- HERO WRAPPER SECTION-->
+      <div class="d-flex justify-content-center hero__wrapper">
+        <!---HERO CONTENT SECTION-->
+        <div class="hero__content">
+          <h1
+            data-aos="fade"
+            data-aos-delay="300"
+            data-aos-duration="1000"
+            data-aos-easing="ease-in-out"
+            class="mb-3"
+            id="headtitleid"
+            class="headtitle row"
+          >
+            Kolberta Tattoo
+          </h1>
+          <h1 class="hero__text">
+            <!-- <span class="line1">Kolberta Tattoo</span><br /> -->
+            <div>
+              <span class="line2">Neo-traditionella tatueringar</span><br />
+              <span class="line3">Med känsla för färg och form.</span><br />
+              <span class="line4">I Örebro</span>
+            </div>
 
-      <div
-        data-aos="fade-down"
-        data-aos-delay="400"
-        data-aos-duration="1000"
-        data-aos-once="false"
-        data-aos-easing="ease-in-out"
-        id="about"
-        class="about-section"
-      >
-        <!-- Om Tatueraren -->
-
-        <div class="green-box">
-          <h1>
-            <span class="line1">Kolberta Tattoo</span><br />
-            <span class="line2">Neo-traditionella tatueringar</span><br />
-            <span class="line3">Med känsla för färg och form.</span><br />
-            <span class="line4">I Örebro</span>
             <!-- Caroline är specialiserad på neo-traditionella motiv med tydliga
             linjer, djupa färger och en konstnärlig känsla för det unika. -->
           </h1>
         </div>
-
-        <div class="img-bg">
+        <!-- HERO IMAGES SECTION-->
+        <div class="hero__images">
           <img
-            src="../public/images/portraitnoBG.png"
+            src="../public/images/tatuerare-orebro.png"
             alt="Tatueringsarbete av Caroline"
             class="portrait-img"
           />
@@ -86,8 +81,23 @@
             alt="Tatueringsarbete av Caroline"
             class="portrait-shape"
           />
+          <!-- <div class="img-bg">
+          </div> -->
         </div>
+        <!-- <h2 class="row m-0 headtitle-sub">Örebro</h2> -->
       </div>
+
+      <!-- <div
+        data-aos="fade-down"
+        data-aos-delay="400"
+        data-aos-duration="1000"
+        data-aos-once="false"
+        data-aos-easing="ease-in-out"
+        id="about"
+        class="about-section"
+      >
+      
+      </div> -->
     </section>
 
     <!-- Boknings cta-->
@@ -127,99 +137,72 @@
         class="gallery-section container pt-2"
       >
         <h2 class="gallery-title text-end">Galleri</h2>
-
-        <div class="carousel row g-3">
-          <div class="col-sm-6 col-md-4">
-            <img
-              src="/public/images/gallery-1.jpeg"
-              alt="Tatuering 1"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4">
-            <img
-              src="/public/images/gallery-2.jpg"
-              alt="Tatuering 2"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4">
-            <img
-              src="/public/images/gallery-3.jpg"
-              alt="Tatuering 3"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4 d-none">
-            <img
-              src="/public/images/gallery-4.jpg"
-              alt="Tatuering 3"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4 d-none">
-            <img
-              src="/public/images/gallery-5.jpg"
-              alt="Tatuering 2"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4 d-none">
-            <img
-              src="/public/images/gallery-6.jpg"
-              alt="Tatuering 2"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4 d-none">
-            <img
-              src="/public/images/gallery-7.jpg"
-              alt="Tatuering 2"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4 d-none">
-            <img
-              src="/public/images/gallery-8.jpg"
-              alt="Tatuering 2"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4 d-none">
-            <img
-              src="/public/images/gallery-9.jpg"
-              alt="Tatuering 2"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4 d-none">
-            <img
-              src="/public/images/gallery-10.jpg"
-              alt="Tatuering 2"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4 d-none">
-            <img
-              src="/public/images/gallery-11.png"
-              alt="Tatuering 2"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4 d-none">
-            <img
-              src="/public/images/gallery-12.jpg"
-              alt="Tatuering 2"
-              class="img-fluid rounded shadow"
-            />
-          </div>
-          <div class="col-sm-6 col-md-4 d-none">
-            <img
-              src="/public/images/gallery-13.png"
-              alt="Tatuering 2"
-              class="img-fluid rounded shadow"
-            />
-          </div>
+        <div class="carousel gallery-grid">
+          <img
+            class="gallery-item"
+            src="/public/images/portfolio-tatuerare-orebro-1.jpeg"
+            alt="Portfolio tatuerare Örebro"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/kurbits-tatuerare-orebro-2.jpg"
+            alt="Kurbits tatuerare Örebro"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/neotraditional-kobra-tatuerare-orebro-3.jpg"
+            alt="Tatuering 3"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/neotraditional-unicorn-tatuerare-orebro-4.jpg"
+            alt="Tatuering 3"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/kurbits-tjur-tatuerare-orebro-5.jpg"
+            alt="Tatuering 2"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/dala-kurbits-tatuerare-orebro-6.jpg"
+            alt="Tatuering 2"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/neo-traditional-hand-tatuerare-orebro-7.jpg"
+            alt="Tatuering 2"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/kurbits-tatuerare-orebro-8.jpg"
+            alt="Tatuering 2"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/dalarna-octopus-tatuerare-orebro-9.jpg"
+            alt="Tatuering 2"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/neotraditional-harmonica-tatuerare-orebro-10.jpg"
+            alt="Tatuering 2"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/neo-traditional-sleeve-tatuerare-orebro-11.png"
+            alt="Tatuering 2"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/award-winning-tattoo-tatuerare-orebro-12.jpg"
+            alt="Tatuering 2"
+          />
+          <img
+            class="gallery-item"
+            src="/public/images/hund-portratt-tatuerare-orebro-13.png"
+            alt="Tatuering 2"
+          />
         </div>
         <div class="text-center mt-4">
           <button id="loadMoreBtn" class="btn-theme">Visa fler bilder</button>
@@ -328,7 +311,10 @@
       </div>
     </footer>
     <div class="footer-image container-fluid">
-      <img src="/public/images/bottom-image.png" alt="big flower" />
+      <img
+        src="/public/images/neo-traditional-tattoo-orebro.png"
+        alt="big flower"
+      />
     </div>
 
     <div

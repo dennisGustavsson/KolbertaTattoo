@@ -2,11 +2,11 @@ export const setupLightbox = () => {
   let currentIndex = -1;
   const allImages = Array.from(document.querySelectorAll("#gallery img"));
   let visibleImages = []; // Håller koll på synliga bilder
-  const maxVisible = 4;
+  const maxVisible = 3;
 
   // ❗ Initialt: dölj alla utom de 4 första
   const galleryItems = Array.from(
-    document.querySelectorAll("#gallery .col-sm-6")
+    document.querySelectorAll("#gallery .gallery-item")
   );
   galleryItems.forEach((el, index) => {
     if (index >= maxVisible) el.classList.add("d-none");
