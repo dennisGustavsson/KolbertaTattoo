@@ -1,14 +1,14 @@
-@use "./breakpoints";
-@use "./variables";
+@use "../core/breakpoints";
+@use "../core/variables";
 
-.care {
+.careSection {
   width: 100%;
-  .care-title {
+  .careTitle {
     font-size: 3rem;
     font-weight: 700;
     text-align: start;
   }
-  .care-box {
+  .careBox {
     background-color: variables.$color-sage;
 
     font-size: 1.2rem;

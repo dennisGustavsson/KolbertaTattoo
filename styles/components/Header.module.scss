@@ -1,7 +1,7 @@
-@use "./breakpoints";
-@use "./variables";
+@use "../core/breakpoints";
+@use "../core/variables";
 
-header {
+.header {
   background-color: variables.$color-sage;
   z-index: 5;
   position: fixed;
@@ -30,7 +30,7 @@ header {
       }
     }
 
-    .nav-links {
+    .navLinks {
       max-height: 0;
       overflow: hidden;
       transition: max-height 0.3s ease-in;
@@ -54,7 +54,7 @@ header {
         margin-inline: 0;
       }
     }
-    .menu-toggle {
+    .menuToggle {
       font-size: 2rem;
       background: none;
       color: white;

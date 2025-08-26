@@ -1,9 +1,9 @@
-@use "./breakpoints";
-@use "./variables";
+@use "../core/breakpoints";
+@use "../core/variables";
 // CSS Grid for gallery images
 
-.gallery-section {
-  .gallery-grid {
+.gallerySection {
+  .galleryGrid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -19,7 +19,7 @@
     }
   }
 
-  .gallery-grid img {
+  .galleryGrid img {
     width: 100%;
     // height: 350px;
     border-radius: 20px;
@@ -30,7 +30,7 @@
     object-fit: cover;
   }
 
-  .gallery-title {
+  .galleryTitle {
     font-size: 5rem;
     font-weight: 700;
     margin-right: 7rem;

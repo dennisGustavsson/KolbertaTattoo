@@ -1,13 +1,13 @@
-@use "./breakpoints";
-@use "./variables";
+@use "../core/breakpoints";
+@use "../core/variables";
 
-.contact-section {
+.contactSection {
   margin-top: 4rem;
-  .contact-title {
+  .contactTitle {
     font-size: 4rem;
     font-weight: 700;
   }
-  .contact-box {
+  .contactBox {
     min-height: 500px;
     display: flex;
     flex-direction: column;
@@ -25,7 +25,7 @@
       font-weight: 600;
     }
 
-    .email-link {
+    .emailLink {
       background-color: variables.$color-dark-goldenrod;
       color: white;
       text-decoration: none;
@@ -73,7 +73,7 @@
   }
 }
 
-.modal-overlay {
+.modalOverlay {
   position: fixed;
   top: 0;
   left: 0;
@@ -86,7 +86,7 @@
   z-index: 1050;
 }
 
-.modal-content {
+.modalContent {
   max-width: 800px;
   width: 90%;
   max-height: 90vh;
@@ -97,6 +97,6 @@
   }
 }
 
-.d-none {
+.hidden {
   display: none !important;
 }

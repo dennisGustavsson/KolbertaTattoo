@@ -1,0 +1,17 @@
+@use '../core/variables';
+.hero {
+  padding-top: 6rem;
+  text-align: center;
+}
+.hero__images {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.hero__images img {
+  max-width: 100%;
+  height: auto;
+}
+.heroContent {
+  margin-bottom: 2rem;
+}

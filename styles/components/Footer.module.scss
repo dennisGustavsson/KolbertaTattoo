@@ -1,6 +1,6 @@
-@use "./breakpoints";
+@use "../core/breakpoints";
 
-.footer-image {
+.footerImage {
   display: none;
 
   @include breakpoints.lg {

@@ -1,13 +1,13 @@
-@use "./breakpoints";
+@use "../core/breakpoints";
 
-.cta-section {
+.ctaSection {
   position: relative;
   @include breakpoints.lg {
     margin-bottom: -70px;
     height: 800px;
     width: 100%;
   }
-  .image-box {
+  .imageBox {
     width: 50%;
     img {
       display: none;
@@ -31,7 +31,7 @@
       }
     }
   }
-  .cta-box {
+  .ctaBox {
     padding-inline: 2rem;
     display: flex;
     flex-direction: column;
