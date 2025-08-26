@@ -7,6 +7,9 @@
     display: grid;
     grid-template-columns: 1fr;
     gap: 2rem;
+    // Remove any overflow or fixed height for testing
+    // overflow: visible;
+    // height: auto;
     @include breakpoints.md {
       grid-template-columns: repeat(3, 1fr);
       gap: 1rem;
@@ -37,11 +40,14 @@
 
   .carousel {
     border-radius: 20px;
-    content-visibility: auto;
+    // content-visibility: auto; // Remove for testing
     background-color: variables.$color-sage;
     padding-top: 3rem;
     padding-inline: 1.3rem;
     padding-bottom: 4.2rem;
+    // Remove any overflow or fixed height for testing
+    // overflow: visible;
+    // height: auto;
     @include breakpoints.lg {
       padding-inline: 3rem;
     }

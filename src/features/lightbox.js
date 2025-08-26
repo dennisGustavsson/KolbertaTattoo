@@ -108,6 +108,10 @@ export const setupLightbox = () => {
     toggleButton.textContent = expanded
       ? "Visa färre bilder"
       : "Visa fler bilder";
+
+    if (window.AOS && typeof window.AOS.refresh === "function") {
+      window.AOS.refresh();
+    }
   });
 
   // Close lightbox when clicking outside the image
